@@ -41,7 +41,7 @@ function GreetingWidget () {
 export default GreetingWidget;
 ```
 
-### (b) Your Debugging Prompt
+### (b) Debugging Prompt
 
 > "I have a React component called **GreetingWidget** that is supposed to display 'Good morning!', 'Good afternoon!', or 'Good evening!' based on the current hour of the day.
 >
@@ -86,7 +86,7 @@ There are **two bugs** in this code:
 
 2. **Logic Error:** The `else if` condition `(currentHour > 12 && currentHour < 18)` is flawed. This logic excludes the 12th hour (12:00 PM to 12:59 PM). If the current hour is 12, `currentHour < 12` is false, and `currentHour > 12` is also false. This causes the code to skip to the final `else` block, incorrectly assigning "Good evening!" during the 12 PM hour.
 
-### (d) Your Fixing Prompt
+### (d) Fixing Prompt
 
 > "Thank you. You've identified a syntax error with `getHours` and a logic error in the `else if` condition.
 >
@@ -156,7 +156,7 @@ function Counter() {
 export default Counter;
 ```
 
-### (b) Your Debugging Prompt
+### (b) Debugging Prompt
 
 > "I have a second React component, **Counter**, which is supposed to increment a count by 3 each time a button is clicked.
 >
@@ -200,7 +200,7 @@ The bug in this component is due to how React handles state updates within a sin
 
 The correct way to update state based on the previous state is to use the **"functional update"** form. Instead of passing a new value, you pass a function that receives the previous state as an argument and returns the new state. This ensures React uses the most up-to-date state for each calculation in the queue.
 
-### (d) Your Fixing Prompt
+### (d) Fixing Prompt
 
 > "That makes sense. The issue is state batching and reading stale state.
 >
@@ -253,8 +253,3 @@ This debugging log demonstrates:
 - The importance of understanding React's state update batching
 - How to use functional updates for state based on previous values
 
-**Key Takeaways:**
-- Always call methods with parentheses `()`
-- Check logical conditions carefully (especially boundary cases like `12 PM`)
-- Use functional updates `setState(prev => ...)` when the new state depends on the previous state
-- AI can be a powerful debugging partner when provided with clear context and code
